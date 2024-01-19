@@ -41,7 +41,7 @@ namespace osu.Framework.Graphics.Effects
             Sigma = BlurSigma,
             Colour = Colour,
             PadExtent = PadExtent,
-
+            Blending = BlendingParameters.Additive,
             DrawOriginal = true,
         });
     }

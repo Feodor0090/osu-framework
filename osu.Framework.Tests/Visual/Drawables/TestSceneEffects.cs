@@ -112,8 +112,8 @@ namespace osu.Framework.Tests.Visual.Drawables
                                 Font = new FontUsage(size: 32),
                             }.WithEffect(new OutlineEffect
                             {
-                                BlurSigma = new Vector2(3f),
-                                Strength = 3f,
+                                BlurSigma = new Vector2(5f),
+                                Strength = 10f,
                                 Colour = Color4.Red,
                                 PadExtent = true,
                             })
@@ -135,8 +135,8 @@ namespace osu.Framework.Tests.Visual.Drawables
                                 Font = new FontUsage(size: 32),
                             }.WithEffect(new GlowEffect
                             {
-                                BlurSigma = new Vector2(3f),
-                                Strength = 3f,
+                                BlurSigma = new Vector2(10f),
+                                Strength = 10f,
                                 Colour = ColourInfo.GradientHorizontal(new Color4(1.2f, 0, 0, 1f), new Color4(0, 1f, 0, 1f)),
                                 PadExtent = true,
                             }),

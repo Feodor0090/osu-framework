@@ -53,4 +53,7 @@
          See https://github.com/xoofx/markdig/issues/564 -->
     <PackageReference Include="Markdig" Version="0.23.0" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Resources\Shaders\sh_TextureWhite.fs" />
+  </ItemGroup>
 </Project>
